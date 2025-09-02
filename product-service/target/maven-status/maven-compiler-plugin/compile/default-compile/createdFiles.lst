@@ -1,0 +1,6 @@
+com\quickshop\product\entity\Product.class
+com\quickshop\product\controller\ProductController.class
+com\quickshop\product\ProductServiceApplication.class
+com\quickshop\product\service\ProductService.class
+com\quickshop\product\dto\ProductDto.class
+com\quickshop\product\repository\ProductRepository.class

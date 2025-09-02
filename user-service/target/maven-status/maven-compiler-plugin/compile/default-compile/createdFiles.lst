@@ -1,0 +1,12 @@
+com\quickshop\user\dto\UserResponseDto.class
+com\quickshop\user\repository\UserRepository.class
+com\quickshop\user\UserServiceApplication.class
+com\quickshop\user\dto\UserRegistrationDto.class
+com\quickshop\user\entity\User.class
+com\quickshop\user\dto\LoginDto.class
+com\quickshop\user\entity\User$Role.class
+com\quickshop\user\dto\JwtResponseDto.class
+com\quickshop\user\service\UserService.class
+com\quickshop\user\controller\AuthController.class
+com\quickshop\user\controller\UserController.class
+com\quickshop\user\security\JwtUtil.class

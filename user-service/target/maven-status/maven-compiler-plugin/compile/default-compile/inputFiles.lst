@@ -1,0 +1,13 @@
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\dto\UserRegistrationDto.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\dto\UserResponseDto.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\controller\UserController.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\UserServiceApplication.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\service\UserService.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\dto\JwtResponseDto.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\repository\UserRepository.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\security\JwtAuthenticationFilter.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\security\JwtUtil.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\config\SecurityConfig.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\controller\AuthController.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\dto\LoginDto.java
+C:\Users\Aamruth Venkatesh\Music\E-Commerce-Platform---QuickShop-\user-service\src\main\java\com\quickshop\user\entity\User.java

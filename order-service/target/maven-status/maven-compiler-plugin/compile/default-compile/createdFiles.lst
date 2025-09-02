@@ -1,0 +1,13 @@
+com\quickshop\order\OrderServiceApplication.class
+com\quickshop\order\entity\ShippingAddress.class
+com\quickshop\order\controller\OrderController.class
+com\quickshop\order\entity\OrderItem.class
+com\quickshop\order\service\OrderService.class
+com\quickshop\order\repository\OrderRepository.class
+com\quickshop\order\entity\Order$OrderStatus.class
+com\quickshop\order\entity\Order$PaymentStatus.class
+com\quickshop\order\entity\Order.class
+com\quickshop\order\service\OrderService$1.class
+com\quickshop\order\dto\OrderItemDto.class
+com\quickshop\order\entity\BillingAddress.class
+com\quickshop\order\dto\OrderDto.class
